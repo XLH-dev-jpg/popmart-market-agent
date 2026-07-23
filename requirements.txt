@@ -1,0 +1,4 @@
+litellm>=1.40
+python-dotenv>=1.0
+snownlp>=0.12
+streamlit>=1.30

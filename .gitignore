@@ -1,0 +1,11 @@
+# 绝对不能上传的：API 密钥
+.env
+.streamlit/secrets.toml
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# 评测输出
+eval_report.json

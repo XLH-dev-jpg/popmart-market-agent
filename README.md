@@ -1,5 +1,7 @@
 # 🎁 潮玩市场情绪 & 定价决策 Agent
 
+🔗 **[在线 Demo](https://popmart-market-agent-4k2b9muuyxunr2dvnegqm3.streamlit.app)**
+
 > 一个面向潮玩消费者的 AI 决策助手：输入一个 IP（如 Labubu），Agent 自主调用「二级市场价格查询」与「微博舆情分析」两个工具，综合输出「现在该入手还是观望」的结构化建议。
 
 ---
